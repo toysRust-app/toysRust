@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 43 216 216">
+<!-- One toy building block. -->
+<g stroke-linejoin="round" stroke-width="12">
+<path d="M128 62 L226 112 L128 162 L30 112 Z" fill="#FFB066" stroke="#FFB066"/>
+<path d="M30 126 L122 173 V240 L30 193 Z" fill="#E8622F" stroke="#E8622F"/>
+<path d="M226 126 L134 173 V240 L226 193 Z" fill="#A83A17" stroke="#A83A17"/></g>
+<path d="M82 78 V104 A46 23 0 0 0 174 104 V78 Z" fill="#D9793C"/>
+<ellipse cx="128" cy="78" rx="46" ry="23" fill="#FFD3A1"/>
+</svg>

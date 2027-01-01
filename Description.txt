@@ -1,0 +1,1 @@
+Install toysRust - A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.
